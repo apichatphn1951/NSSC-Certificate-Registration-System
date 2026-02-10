@@ -1,0 +1,7 @@
+{
+  "name": "Certificate Registration System",
+  "description": "A professional dashboard for searching and verifying certificate records from Google Sheets data, featuring an integrated AI assistant for smart data querying.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
